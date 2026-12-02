@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Номер комнаты:"/>
+
+        <EditText
+            android:id="@+id/etEditRoomNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:padding="6dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="8dp"
+            android:text="Этаж:"/>
+
+        <EditText
+            android:id="@+id/etEditFloor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:padding="6dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="8dp"
+            android:text="Цена за сутки:"/>
+
+        <EditText
+            android:id="@+id/etEditPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal"
+            android:padding="6dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="8dp"
+            android:text="Тип номера:"/>
+
+        <RadioGroup
+            android:id="@+id/rgEditRoomType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/rbEditEconomy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Эконом"/>
+
+            <RadioButton
+                android:id="@+id/rbEditStandard"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Стандарт"/>
+
+            <RadioButton
+                android:id="@+id/rbEditLux"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Люкс"/>
+        </RadioGroup>
+
+        <CheckBox
+            android:id="@+id/cbEditBooked"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Забронирован"/>
+    </LinearLayout>
+</ScrollView>
